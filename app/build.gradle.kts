@@ -20,7 +20,19 @@ android {
         }
     }
 
+    signingConfigs {
+        getByName("debug") {
+            // Явно включаем все три схемы подписи для совместимости с Android 8.0+
+            enableV1Signing = true
+            enableV2Signing = true
+            enableV3Signing = true
+        }
+    }
+
     buildTypes {
+        debug {
+            signingConfig = signingConfigs.getByName("debug")
+        }
         release {
             isMinifyEnabled = false
             proguardFiles(
