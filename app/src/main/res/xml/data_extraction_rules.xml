@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Правила облачного резервного копирования будут уточнены позже -->
+    </cloud-backup>
+    <device-transfer>
+        <!-- Правила переноса данных между устройствами будут уточнены позже -->
+    </device-transfer>
+</data-extraction-rules>

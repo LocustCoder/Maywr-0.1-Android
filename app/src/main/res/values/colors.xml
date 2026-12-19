@@ -1,0 +1,5 @@
+<resources>
+    <!-- Цвет фона окна до отрисовки первого кадра Compose (совпадает с фоном тёмной темы) -->
+    <color name="maywr_window_background">#FF121316</color>
+    <color name="maywr_launcher_background">#FF1B1D21</color>
+</resources>

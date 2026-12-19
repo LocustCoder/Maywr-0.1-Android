@@ -1,0 +1,155 @@
+<resources>
+    <string name="app_name">Maywr</string>
+    <string name="app_tagline">Мобильный графический редактор</string>
+
+    <!-- Переключатель UI-скина -->
+    <string name="skin_section_title">Оформление интерфейса</string>
+    <string name="skin_section_description">Стиль панелей и кнопок. Переключается сразу и сохраняется на устройстве.</string>
+    <string name="skin_material3">Material 3</string>
+    <string name="skin_liquid_glass">Liquid Glass</string>
+    <string name="skin_saved_hint">Выбор сохраняется автоматически</string>
+    <string name="skin_open_cd">Настройки оформления</string>
+    <string name="skin_done">Готово</string>
+
+    <!-- Экран проектов -->
+    <string name="projects_title">Проекты</string>
+    <string name="projects_new">Создать проект</string>
+    <string name="projects_empty_title">Пока нет проектов</string>
+    <string name="projects_empty_description">Создайте первый проект: бесконечный холст или фрейм с нужными размерами.</string>
+    <string name="project_mode_infinite">Бесконечный холст</string>
+    <string name="project_mode_frame">Фрейм</string>
+    <string name="project_frame_size">%1$s × %2$s</string>
+    <string name="project_layers_count">Слоёв: %1$d</string>
+    <string name="project_edit_cd">Переименовать проект</string>
+    <string name="project_delete_cd">Удалить проект</string>
+    <string name="project_default_name">Новый проект</string>
+
+    <!-- Диалоги проектов -->
+    <string name="dialog_create_title">Новый проект</string>
+    <string name="dialog_name_label">Название</string>
+    <string name="dialog_mode_label">Режим холста</string>
+    <string name="dialog_mode_infinite">Бесконечный</string>
+    <string name="dialog_mode_frame">Фрейм</string>
+    <string name="dialog_mode_infinite_hint">Холст без границ: панорамируйте и масштабируйте свободно.</string>
+    <string name="dialog_mode_frame_hint">Рабочая область с фиксированными размерами в пикселях.</string>
+    <string name="dialog_width_label">Ширина</string>
+    <string name="dialog_height_label">Высота</string>
+    <string name="dialog_px">px</string>
+    <string name="dialog_size_error">Размеры должны быть от 1 до 10000 px</string>
+    <string name="dialog_create_confirm">Создать</string>
+    <string name="dialog_cancel">Отмена</string>
+    <string name="dialog_rename_title">Переименовать проект</string>
+    <string name="dialog_save">Сохранить</string>
+    <string name="dialog_delete_title">Удалить проект?</string>
+    <string name="dialog_delete_message">Проект «%1$s» будет удалён без возможности восстановления.</string>
+    <string name="dialog_delete_confirm">Удалить</string>
+
+    <!-- Редактор -->
+    <string name="editor_back_cd">Назад</string>
+    <string name="editor_zoom_out_cd">Уменьшить</string>
+    <string name="editor_zoom_in_cd">Увеличить</string>
+    <string name="editor_fit">Вписать</string>
+    <string name="editor_zoom_percent">%1$d%%</string>
+    <string name="editor_loading">Загрузка проекта…</string>
+    <string name="editor_not_found">Проект не найден</string>
+    <string name="editor_unknown_document">Документ</string>
+
+    <!-- Инструменты редактора -->
+    <string name="tool_select">Выделение</string>
+    <string name="tool_rectangle">Прямоугольник</string>
+    <string name="tool_ellipse">Эллипс</string>
+    <string name="tool_line">Линия</string>
+    <string name="tool_container">Контейнер</string>
+    <string name="tool_text">Текст</string>
+    <string name="tool_button">Кнопка</string>
+    <string name="tool_scrollbar">Ползунок прокрутки</string>
+    <string name="editor_layers_cd">Слои</string>
+    <string name="editor_properties_cd">Свойства слоя</string>
+    <string name="editor_add_image_cd">Добавить изображение</string>
+
+    <!-- Фон рабочей области -->
+    <string name="background_open_cd">Фон рабочей области</string>
+    <string name="background_title">Фон рабочей области</string>
+    <string name="background_hint_frame">Цвет или градиент фона фрейма. Применяется на холсте и при экспорте.</string>
+    <string name="background_hint_infinite">Цвет или градиент фона бесконечного холста.</string>
+    <string name="background_gradient">Градиент</string>
+    <string name="background_color">Цвет фона</string>
+    <string name="background_color_start">Первый цвет градиента</string>
+    <string name="background_color_end">Второй цвет градиента</string>
+    <string name="background_gradient_angle">Угол градиента</string>
+
+    <!-- Библиотека компонентов Material 3 -->
+    <string name="elements_open_cd">Библиотека компонентов Material 3</string>
+    <string name="elements_title">Библиотека Material 3</string>
+    <string name="elements_hint">Нажмите на компонент, чтобы вставить его в центр видимой области холста. Свойства откроются в инспекторе.</string>
+    <string name="element_m3_switch">Switch</string>
+    <string name="element_m3_checkbox">Checkbox</string>
+    <string name="element_m3_slider">Slider</string>
+    <string name="element_m3_textfield">TextField</string>
+    <string name="element_m3_card">Card</string>
+    <string name="element_m3_chip">Chip</string>
+    <string name="element_m3_top_app_bar">TopAppBar</string>
+    <string name="element_m3_navigation_bar">NavigationBar</string>
+
+    <!-- Панель слоёв -->
+    <string name="layers_title">Слои</string>
+    <string name="layers_empty">Слоёв пока нет. Выберите инструмент и нарисуйте фигуру на холсте.</string>
+    <string name="layer_hide_cd">Скрыть слой</string>
+    <string name="layer_show_cd">Показать слой</string>
+    <string name="layer_lock_cd">Заблокировать слой</string>
+    <string name="layer_unlock_cd">Разблокировать слой</string>
+    <string name="layer_move_up_cd">Поднять слой</string>
+    <string name="layer_move_down_cd">Опустить слой</string>
+    <string name="layer_delete_cd">Удалить слой</string>
+
+    <!-- Инспектор свойств слоя -->
+    <string name="layer_locked_note">Слой скрыт или заблокирован. Снимите блокировку в списке слоёв, чтобы менять свойства.</string>
+    <string name="prop_fill">Заливка</string>
+    <string name="prop_stroke">Обводка</string>
+    <string name="prop_line_color">Цвет линии</string>
+    <string name="prop_stroke_width">Толщина обводки</string>
+    <string name="prop_line_width">Толщина линии</string>
+    <string name="prop_corner_radius">Скругление</string>
+    <string name="prop_opacity">Прозрачность</string>
+    <string name="prop_value_px">%1$d px</string>
+    <string name="prop_value_percent">%1$d%%</string>
+    <string name="prop_value_degrees">%1$d°</string>
+    <string name="prop_text">Текст</string>
+    <string name="prop_button_text">Текст кнопки</string>
+    <string name="prop_button_color">Цвет кнопки</string>
+    <string name="prop_text_color">Цвет текста</string>
+    <string name="prop_font_family">Шрифт</string>
+    <string name="prop_font_size">Размер шрифта</string>
+    <string name="prop_font_weight">Начертание</string>
+    <string name="prop_font_style">Стиль</string>
+    <string name="prop_checked">Включено</string>
+    <string name="prop_accent_color">Акцентный цвет</string>
+    <string name="prop_slider_value">Значение</string>
+    <string name="prop_textfield_text">Текст поля</string>
+    <string name="prop_outline_color">Цвет обводки</string>
+    <string name="prop_card_color">Цвет карточки</string>
+    <string name="prop_selected_state">Выбран</string>
+    <string name="prop_title_text">Текст заголовка</string>
+    <string name="prop_background_color">Цвет фона</string>
+    <string name="prop_scroll_thumb">Цвет бегунка</string>
+    <string name="prop_scroll_track">Цвет дорожки</string>
+    <string name="prop_scroll_position">Положение прокрутки</string>
+    <string name="prop_state_on">Вкл</string>
+    <string name="prop_state_off">Выкл</string>
+
+    <!-- Экспорт -->
+    <string name="editor_export_cd">Экспорт</string>
+    <string name="export_dialog_title">Экспорт</string>
+    <string name="export_region_label">Что экспортировать</string>
+    <string name="export_region_whole">Весь документ</string>
+    <string name="export_region_selection">Выделенный слой</string>
+    <string name="export_format_label">Формат</string>
+    <string name="export_format_png">PNG</string>
+    <string name="export_format_jpeg">JPEG</string>
+    <string name="export_hint_png">PNG: фрейм — с фоном (цвет или градиент), бесконечный холст и выделение — с прозрачным фоном.</string>
+    <string name="export_hint_jpeg">JPEG: без прозрачности, фон берётся из цвета или градиента документа.</string>
+    <string name="export_confirm">Экспортировать</string>
+    <string name="export_in_progress">Сохранение файла…</string>
+    <string name="export_success">Файл сохранён</string>
+    <string name="export_error">Не удалось сохранить файл</string>
+</resources>
